@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unnamed Battle Sim</title>
+  <style>
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Unnamed Battle Sim</h1>
+    <p>A Debatably Half-Assed Interactive Experience by Adon Smith Griffin</p>
+  </header>
+
+  <main>
+
+    <section id="high-concept">
+      <h2>High Concept</h2>
+      <p>
+        A game where the player can simulate a turn-based battle. They'll have the ability to choose
+        between a set of characters<sup><a href="#note-1">1</a></sup> with different sets of
+        abilities<sup><a href="#note-2">2</a></sup> to fight their friends/themselves or against a
+        CPU<sup><a href="#note-3">3</a></sup> with the sole purpose of outwitting the other to win.
+      </p>
+    </section>
+
+    <section id="genre">
+      <h2>Genre</h2>
+      <p>Strategy, battle simulator</p>
+    </section>
+
+    <section id="platform">
+      <h2>Platform</h2>
+      <ul>
+        <li>Desktop web</li>
+        <li>Mobile web<sup><a href="#note-4">4</a></sup></li>
+      </ul>
+    </section>
+
+    <section id="story">
+      <h2>Story</h2>
+      <p>
+        The game has no real premise or story-at the very most, the characters involved just
+        really want to beat each other up because why not? Creating this game stems from a personal
+        project I've created once in the past in Godot, where I made a game similar to this idea for
+        a fellowship. Considering how I believe that I have enough resources in JavaScript to create
+        this and have it work smoothly, why not give it a shot?
+      </p>
+    </section>
+
+    <section id="gameplay">
+      <h2>Gameplay</h2>
+      <p>
+        The player will be open to selecting what gamemode they'd like to play in
+        (singleplayer<sup><a href="#note-5">5</a></sup> and
+        multiplayer<sup><a href="#note-6">6</a></sup>). Afterward, the player will be prompted to
+        select a character, where a brief description of the character and the moves it has will
+        also be displayed. Once the player is in the battle, they'll be able to choose between
+        several attacks to use, and also have the ability to gain details on each move. Once a move
+        is selected, the player is shown the results of the attack. This loop continues until either
+        the player prevails or gets defeated. Regardless, a notification is displayed declaring who
+        has won, and the player is brought back to the main menu to repeat the entire process.
+      </p>
+      <p>
+        Controls are pretty limited, with the player being able to use six total buttons: four of
+        them representing the cardinal directions, and the two representing select, being equivalent
+        to a left-click; and the other being a "detail" button, equivalent to a right-click.
+      </p>
+      <p>
+        The player will learn how to play through prompts given in the game. It requires some level
+        of understanding of general turn-based RPG mechanics and stats, but other than that, it
+        should be very straightforward and clear.
+      </p>
+    </section>
+
+    <section id="mockups">
+      <h2>Mockup Pictures</h2>
+
+      <figure>
+        <!-- IMAGE PLACEHOLDER: Mockup 1 - Blank game screen. Black screen with a white-outlined display area,
+             and a white control bar below it with buttons: L, U, D, R, Home, Left Click, Right Click.
+             Replace the src below with your image link. -->
+        <img src="assets/propsal_things/blank_screen.png" alt="Mockup of the blank game screen with the control bar (L, U, D, R, Home, Left Click, Right Click)">
+      </figure>
+
+      <figure>
+        <!-- IMAGE PLACEHOLDER: Mockup 2 - Character Select screen. Title "Character Select" at the top,
+             three character image cards in a row ("Wow an image of a character really super cool or
+             something like that"), and a character details card on the right (stats, moves, and
+             descriptions of said moves). Control bar below.
+             Replace the src below with your image link. -->
+        <img src="assets/propsal_things/character_select.png" alt="Mockup of the Character Select screen with three character cards and a details panel">
+      </figure>
+
+      <figure>
+        <img src="assets/propsal_things/battle_screen.png" alt="Mockup of the battle screen showing character sprites, three move icons, and a move details box">
+      </figure>
+
+      <figure>
+        <img src="assets/propsal_things/game_mode_select.png" alt="Mockup of the Select a Game Mode screen with Singleplayer and Multiplayer options">
+      </figure>
+
+      <figure>
+        <img src="assets/propsal_things/main_menu.png" alt="Mockup of the title screen reading Untitled Battle Game with Press Any Button to Start">
+      </figure>
+    </section>
+
+    <section id="other">
+      <h2>Other</h2>
+      <p>There are many details to mention (thus the superscripts) that are well worth mentioning now.</p>
+
+      <ol>
+        <li id="note-1">
+          Without a doubt, there will be a fixed number of characters. However, if I have enough time
+          (and if I feel like doing it), I will add a character creator that allows any sprite and a
+          collection of stats and pre-determined moves to be added
+        </li>
+        <li id="note-2">
+          Every character will have one unique move and two common moves that are across each
+          character. With extra time, more moves will be added.
+        </li>
+        <li id="note-3">
+          Although I've created a CPU system before, it may pose a challenge to make one in
+          JavaScript. As a result, I'll focus my time on making multiplayer work first
+          <em>then</em> try to tackle singleplayer. Again-this is really only if I feel like
+          going further beyond effort and if I have the time to do so.
+        </li>
+        <li id="note-4">
+          Although I would like my UI to be responsive, no concept art has been made yet to consider
+          that. This is the very last thing I'd like to do-after I've finished everything I
+          could possibly do (including a successful implementation of the CPU)
+        </li>
+        <li id="note-5">
+          As already mentioned, singleplayer isn't something I'll be focusing on for most of the
+          project. However, it's still an opportunity depending on how I feel after making
+          multiplayer.
+        </li>
+        <li id="note-6">
+          100%, I will be working on multiplayer first so that an exchange can happen.
+        </li>
+      </ol>
+
+      <p>
+        Above all-I'm trying to make something that's worth putting on a portfolio, and
+        considering this is the only class I'm allowed creativity in programming and game
+        development in general, it's really the biggest shot I get to try something (other than a
+        game jam or personal projects)
+      </p>
+    </section>
+
+    <section id="about">
+      <h2>About the Developer</h2>
+      <p>
+        I (Adon Smith Griffin) am currently a third-year student seeking his Bachelors degree in GDD
+        (hopefully his BS/MS, but we'll see more about that in time). My skill set includes NPC
+        behavior, back-end programming, gameplay programming, and systems programming. In my spare
+        time, I love to play games that use my brain (my personal go-to at the moment is Kerbal Space
+        Program), play with my Rubik's cube (just learned F2L and 2-look OLL; getting my average from
+        about ~60s to ~50s), and go outside and ride my bike (shocker-I know).
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>
